@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE INCI LAB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Меню -->
+    <header>
+        <h1 class="logo">THE INCI LAB</h1>
+        <nav class="menu">
+            <a href="#home" class="menu-item">Главная</a>
+            <a href="#favorites" class="menu-item">Избранное</a>
+            <a href="#catalog" class="menu-item">Каталог</a>
+            <a href="#about" class="menu-item">О нас</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Главная -->
+        <section id="home" class="page">
+            <div class="input-section">
+                <label>Введите состав с этикетки:</label>
+                <div class="input-group">
+                    <input type="text" placeholder="Aqua, Glycerin, Retinol..." value="Retinol, Hyaluronic Acid">
+                    <button>Поиск</button>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <h2>РЕЗУЛЬТАТЫ АНАЛИЗА</h2>
+                <div class="cards">
+                    <!-- Ретинол -->
+                    <div class="ingredient-card">
+                        <h3>Retinol — Ретинол</h3>
+                        <p><strong>Описание:</strong> Форма витамина А. Ускоряет обновление клеток.</p>
+                        <p><strong>Функции:</strong> Антивозрастной, Регенерирующий</p>
+                        <p><strong>Безопасность:</strong> <span class="badge orange">Активен</span></p>
+                        <p><strong>Совместимость:</strong> ✔️ Гиалуроновая кислота, ✔️ Ниацинамид, ❌ Кислоты</p>
+                        <div class="card-actions">
+                            <a href="#favorites" class="btn-fav">⭐ В избранное</a>
+                        </div>
+                    </div>
+
+                    <!-- Гиалуроновая кислота -->
+                    <div class="ingredient-card">
+                        <h3>Hyaluronic Acid — Гиалуроновая кислота</h3>
+                        <p><strong>Описание:</strong> Увлажнитель, удерживает влагу.</p>
+                        <p><strong>Функции:</strong> Увлажнение</p>
+                        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+                        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+                        <div class="card-actions">
+                            <a href="#favorites" class="btn-fav">⭐ В избранное</a>
+                        </div>
+                    </div>
+
+                    <!-- Гликолевая кислота -->
+                    <div class="ingredient-card">
+                        <h3>Glycolic Acid — Гликолевая кислота</h3>
+                        <p><strong>Описание:</strong> AHA-кислота. Отшелушивает.</p>
+                        <p><strong>Функции:</strong> Отшелушивающий</p>
+                        <p><strong>Безопасность:</strong> <span class="badge orange">Активен</span></p>
+                        <p><strong>Совместимость:</strong> ✔️ Гиалуроновая кислота, ❌ Ретинол</p>
+                        <div class="card-actions">
+                            <a href="#favorites" class="btn-fav">⭐ В избранное</a>
+                        </div>
+                    </div>
+
+                    <!-- Ниацинамид -->
+                    <div class="ingredient-card">
+                        <h3>Niacinamide — Ниацинамид</h3>
+                        <p><strong>Описание:</strong> Витамин B3. Укрепляет барьер.</p>
+                        <p><strong>Функции:</strong> Осветляющий, Укрепляющий</p>
+                        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+                        <p><strong>Совместимость:</strong> ✔️ Цинк, ✔️ Ретинол, ❌ Витамин С</p>
+                        <div class="card-actions">
+                            <a href="#favorites" class="btn-fav">⭐ В избранное</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Избранное -->
+        <section id="favorites" class="page">
+            <div class="results-section">
+                <h2>❤️ ИЗБРАННОЕ</h2>
+                <div class="cards">
+                    <div class="empty-state">
+                        <p>В избранном пока ничего нет</p>
+                        <p class="hint">⭐ Нажмите "В избранное" на главной странице</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Каталог -->
+        <section id="catalog" class="page">
+            <div class="results-section">
+                <h2>📚 КАТАЛОГ КОМПОНЕНТОВ</h2>
+
+                <!-- Поиск -->
+                <div class="catalog-search">
+                    <input type="text" placeholder="🔍 Поиск по каталогу...">
+                    <button>Поиск</button>
+                </div>
+
+                <!-- Буква A -->
+                <div class="catalog-letter">A</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Aqua</strong>
+                        <span class="item-desc">Вода — Основа</span>
+                        <a href="#modal-aqua" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Alcohol Denat</strong>
+                        <span class="item-desc">Денатурированный спирт — Спирты</span>
+                        <a href="#modal-alcohol" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Aloe Vera</strong>
+                        <span class="item-desc">Сок алоэ — Растительные экстракты</span>
+                        <a href="#modal-aloe" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква C -->
+                <div class="catalog-letter">C</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Caffeine</strong>
+                        <span class="item-desc">Кофеин — Активы</span>
+                        <a href="#modal-caffeine" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Ceramides</strong>
+                        <span class="item-desc">Керамиды — Липиды</span>
+                        <a href="#modal-ceramides" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Citric Acid</strong>
+                        <span class="item-desc">Лимонная кислота — Регуляторы pH</span>
+                        <a href="#modal-citric" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква G -->
+                <div class="catalog-letter">G</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Glycerin</strong>
+                        <span class="item-desc">Глицерин — Увлажнители</span>
+                        <a href="#modal-glycerin" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Glycolic Acid</strong>
+                        <span class="item-desc">Гликолевая кислота — Кислоты</span>
+                        <a href="#modal-glycolic" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква H -->
+                <div class="catalog-letter">H</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Hyaluronic Acid</strong>
+                        <span class="item-desc">Гиалуроновая кислота — Увлажнители</span>
+                        <a href="#modal-hyaluronic" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква N -->
+                <div class="catalog-letter">N</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Niacinamide</strong>
+                        <span class="item-desc">Ниацинамид — Витамины</span>
+                        <a href="#modal-niacinamide" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква P -->
+                <div class="catalog-letter">P</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Panthenol</strong>
+                        <span class="item-desc">Пантенол — Витамины</span>
+                        <a href="#modal-panthenol" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Parfum</strong>
+                        <span class="item-desc">Отдушка — Добавки</span>
+                        <a href="#modal-parfum" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Peptides</strong>
+                        <span class="item-desc">Пептиды — Активы</span>
+                        <a href="#modal-peptides" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква R -->
+                <div class="catalog-letter">R</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Retinol</strong>
+                        <span class="item-desc">Ретинол — Активные компоненты</span>
+                        <a href="#modal-retinol" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква S -->
+                <div class="catalog-letter">S</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Salicylic Acid</strong>
+                        <span class="item-desc">Салициловая кислота — Кислоты</span>
+                        <a href="#modal-salicylic" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>SLS</strong>
+                        <span class="item-desc">Сульфат — ПАВ</span>
+                        <a href="#modal-sls" class="btn-details">Подробнее</a>
+                    </div>
+                    <div class="catalog-item">
+                        <strong>Squalane</strong>
+                        <span class="item-desc">Сквалан — Масла</span>
+                        <a href="#modal-squalane" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква V -->
+                <div class="catalog-letter">V</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Vitamin C</strong>
+                        <span class="item-desc">Витамин С — Антиоксиданты</span>
+                        <a href="#modal-vitamin-c" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+
+                <!-- Буква Z -->
+                <div class="catalog-letter">Z</div>
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <strong>Zinc</strong>
+                        <span class="item-desc">Цинк — Минералы</span>
+                        <a href="#modal-zinc" class="btn-details">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О нас -->
+        <section id="about" class="page">
+            <div class="results-section">
+                <h2>🔬 О ПРОЕКТЕ</h2>
+                <div class="about-card">
+                    <h3>THE INCI LAB</h3>
+                    <p>Лаборатория косметических составов - веб-приложение для расшифровки INCI-составов косметических средств</p>
+                    <p>Разработчик: Леготкина Елизавета, группа 434 СПбГТИ(ТУ)</p>
+                    <p>✔️ - Хорошая пара, ❌ - Несовместимость</p>
+                    <p><span class="badge green">Безопасен</span> - не вызывает раздражения</p>
+                    <p><span class="badge yellow">Осторожен</span> - может вызвать реакцию</p>
+                    <p><span class="badge orange">Активен</span> - мощный компонент, требует привыкания</p>
+                    <p><span class="badge red">Опасен</span> - вреден, лучше избегать</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<!-- Модальные окна -->
+<div id="modal-aqua" class="modal">
+    <div class="modal-content">
+        <h3>Aqua — Вода</h3>
+        <p><strong>Описание:</strong> Очищенная вода, основа косметических средств. Служит растворителем для других компонентов.</p>
+        <p><strong>Функции:</strong> Растворитель, Основа</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-alcohol" class="modal">
+    <div class="modal-content">
+        <h3>Alcohol Denat — Денатурированный спирт</h3>
+        <p><strong>Описание:</strong> Этанол с добавками. Используется как растворитель, антисептик. Сильно сушит кожу.</p>
+        <p><strong>Функции:</strong> Растворитель, Антисептик</p>
+        <p><strong>Безопасность:</strong> <span class="badge red">Опасен</span></p>
+        <p><strong>Совместимость:</strong> ❌ Чувствительная кожа, ❌ Сухая кожа</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-aloe" class="modal">
+    <div class="modal-content">
+        <h3>Aloe Barbadensis — Сок алоэ вера</h3>
+        <p><strong>Описание:</strong> Натуральный компонент, увлажняет, успокаивает, снимает воспаление и раздражение.</p>
+        <p><strong>Функции:</strong> Увлажнитель, Успокаивающий, Противовоспалительный</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-caffeine" class="modal">
+    <div class="modal-content">
+        <h3>Caffeine — Кофеин</h3>
+        <p><strong>Описание:</strong> Тонизирует кожу, улучшает микроциркуляцию, помогает бороться с отеками.</p>
+        <p><strong>Функции:</strong> Тонизирующий, Антиоксидант</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-ceramides" class="modal">
+    <div class="modal-content">
+        <h3>Ceramides — Керамиды</h3>
+        <p><strong>Описание:</strong> Липиды, которые восстанавливают защитный барьер кожи, удерживают влагу.</p>
+        <p><strong>Функции:</strong> Восстанавливающий, Увлажнитель</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Ретинол, ✔️ Кислоты, ✔️ Ниацинамид</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-citric" class="modal">
+    <div class="modal-content">
+        <h3>Citric Acid — Лимонная кислота</h3>
+        <p><strong>Описание:</strong> Регулятор pH. Подкисляет средство до уровня pH кожи. Может использоваться в низких концентрациях.</p>
+        <p><strong>Функции:</strong> Регулятор pH, Консервант</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-glycerin" class="modal">
+    <div class="modal-content">
+        <h3>Glycerin — Глицерин</h3>
+        <p><strong>Описание:</strong> Притягивает влагу из воздуха, увлажняет кожу. Безопасен в концентрациях до 30%.</p>
+        <p><strong>Функции:</strong> Увлажнитель, Смягчитель</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-glycolic" class="modal">
+    <div class="modal-content">
+        <h3>Glycolic Acid — Гликолевая кислота</h3>
+        <p><strong>Описание:</strong> AHA-кислота. Отшелушивает ороговевшие клетки, выравнивает тон кожи, стимулирует обновление.</p>
+        <p><strong>Функции:</strong> Отшелушивающий, Осветляющий</p>
+        <p><strong>Безопасность:</strong> <span class="badge orange">Активен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Гиалуроновая кислота, ❌ Ретинол (в один день), ❌ Другие кислоты</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-hyaluronic" class="modal">
+    <div class="modal-content">
+        <h3>Hyaluronic Acid — Гиалуроновая кислота</h3>
+        <p><strong>Описание:</strong> Мощный увлажнитель. Удерживает влагу в коже, уменьшает обезвоженность, делает кожу упругой.</p>
+        <p><strong>Функции:</strong> Увлажнитель</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-niacinamide" class="modal">
+    <div class="modal-content">
+        <h3>Niacinamide — Ниацинамид</h3>
+        <p><strong>Описание:</strong> Витамин B3. Укрепляет защитный барьер кожи, осветляет пигментацию, сужает поры.</p>
+        <p><strong>Функции:</strong> Осветляющий, Укрепляющий, Себорегулирующий</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Цинк, ✔️ Ретинол, ❌ Витамин С (высокие дозы)</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-panthenol" class="modal">
+    <div class="modal-content">
+        <h3>Panthenol — Пантенол</h3>
+        <p><strong>Описание:</strong> Провитамин B5. Увлажняет, успокаивает, заживляет, укрепляет защитный барьер кожи.</p>
+        <p><strong>Функции:</strong> Увлажнитель, Заживляющий, Успокаивающий</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-parfum" class="modal">
+    <div class="modal-content">
+        <h3>Parfum — Отдушка</h3>
+        <p><strong>Описание:</strong> Смесь ароматических соединений. Маскирует запах основы. Часто содержит аллергены.</p>
+        <p><strong>Функции:</strong> Ароматизатор</p>
+        <p><strong>Безопасность:</strong> <span class="badge yellow">Осторожен</span></p>
+        <p><strong>Совместимость:</strong> ❌ Чувствительная кожа, ❌ Аллергики</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-peptides" class="modal">
+    <div class="modal-content">
+        <h3>Peptides — Пептиды</h3>
+        <p><strong>Описание:</strong> Короткие цепочки аминокислот. Стимулируют выработку коллагена, разглаживают морщины.</p>
+        <p><strong>Функции:</strong> Антивозрастной, Укрепляющий</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-retinol" class="modal">
+    <div class="modal-content">
+        <h3>Retinol — Ретинол</h3>
+        <p><strong>Описание:</strong> Форма витамина А. Ускоряет обновление клеток, борется с морщинами, стимулирует выработку коллагена.</p>
+        <p><strong>Функции:</strong> Антивозрастной, Регенерирующий</p>
+        <p><strong>Безопасность:</strong> <span class="badge orange">Активен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Гиалуроновая кислота, ✔️ Ниацинамид, ✔️ Керамиды, ❌ Кислоты AHA/BHA, ❌ Витамин С</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-salicylic" class="modal">
+    <div class="modal-content">
+        <h3>Salicylic Acid — Салициловая кислота</h3>
+        <p><strong>Описание:</strong> BHA-кислота. Проникает в поры, борется с акне, отшелушивает, уменьшает воспаления.</p>
+        <p><strong>Функции:</strong> Отшелушивающий, Противовоспалительный, Против акне</p>
+        <p><strong>Безопасность:</strong> <span class="badge yellow">Осторожен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Ниацинамид, ✔️ Цинк, ❌ Ретинол</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-sls" class="modal">
+    <div class="modal-content">
+        <h3>SLS — Сульфат</h3>
+        <p><strong>Описание:</strong> Агрессивное поверхностно-активное вещество. Сильно очищает, но может вызывать раздражение и сухость.</p>
+        <p><strong>Функции:</strong> Пенообразователь, Очиститель</p>
+        <p><strong>Безопасность:</strong> <span class="badge red">Опасен</span></p>
+        <p><strong>Совместимость:</strong> ❌ Чувствительная кожа, ❌ Сухая кожа, ❌ Кожа с акне</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-squalane" class="modal">
+    <div class="modal-content">
+        <h3>Squalane — Сквалан</h3>
+        <p><strong>Описание:</strong> Легкое масло, близкое по структуре к кожному себуму. Отлично смягчает, не забивает поры.</p>
+        <p><strong>Функции:</strong> Смягчитель, Увлажнитель</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Со всеми компонентами</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-vitamin-c" class="modal">
+    <div class="modal-content">
+        <h3>Vitamin C — Витамин С</h3>
+        <p><strong>Описание:</strong> Мощный антиоксидант. Осветляет пигментацию, стимулирует выработку коллагена, защищает от свободных радикалов.</p>
+        <p><strong>Функции:</strong> Антиоксидант, Осветляющий, Антивозрастной</p>
+        <p><strong>Безопасность:</strong> <span class="badge yellow">Осторожен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Витамин Е, ✔️ Гиалуроновая кислота, ❌ Ниацинамид (высокие дозы), ❌ Ретинол</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-zinc" class="modal">
+    <div class="modal-content">
+        <h3>Zinc — Цинк</h3>
+        <p><strong>Описание:</strong> Минерал с противовоспалительным действием. Подсушивает акне, регулирует выработку себума.</p>
+        <p><strong>Функции:</strong> Противовоспалительный, Себорегулирующий</p>
+        <p><strong>Безопасность:</strong> <span class="badge green">Безопасен</span></p>
+        <p><strong>Совместимость:</strong> ✔️ Ниацинамид, ✔️ Салициловая кислота</p>
+        <div class="modal-actions">
+            <a href="#favorites" class="btn-modal-fav">⭐ В избранное</a>
+            <a href="#" class="btn-modal-close">Закрыть</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>
